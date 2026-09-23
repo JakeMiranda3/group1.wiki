@@ -12,7 +12,7 @@ Jake Miranda : jmirand3@my.westga.edu
 
 Matthew Shirley : mshirle5@my.westga.edu 
 
-Colby Daniel : 
+Colby Daniel : cdanie23@my.westga.edu
 
 William Sitt : wsitt1@my.westga.edu
 
