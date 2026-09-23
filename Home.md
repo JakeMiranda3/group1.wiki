@@ -4,7 +4,10 @@ The purpose of this project is to develop a data base health care system for a c
 
 ## Group 1
 Jake Miranda : jmirand3@my.westga.edu
+
 Matthew Shirley : 
+
 Colby Daniel : 
+
 William Sitt : 
 
