@@ -10,7 +10,7 @@ For the project we will use the following technologies:
 ## Authors
 Jake Miranda : jmirand3@my.westga.edu
 
-Matthew Shirley : 
+Matthew Shirley : mshirle5@my.westga.edu 
 
 Colby Daniel : 
 
