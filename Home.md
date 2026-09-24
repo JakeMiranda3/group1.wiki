@@ -17,5 +17,4 @@ Colby Daniel : cdanie23@my.westga.edu
 William Sitt : wsitt1@my.westga.edu
 
 ## Relational Schema Diagram
-[text](url)
-<img width="2000" height="2000" alt="sprint1_info_final_schema" src="https://github.com/user-attachments/assets/a0ff8863-66f8-4853-90c5-c35d0206e749" />
+[[Relational Schema Diagram]]
