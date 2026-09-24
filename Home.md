@@ -13,6 +13,8 @@ Jake Miranda : jmirand3@my.westga.edu
 Matthew Shirley : mshirle5@my.westga.edu 
 
 Colby Daniel : cdanie23@my.westga.edu
+<img width="1020" height="1020" alt="sprint1_info_final_schema (1)" src="https://github.com/user-attachments/assets/ed852225-2603-46ad-ac75-6f879756fbda" />
+
 
 William Sitt : wsitt1@my.westga.edu
 
