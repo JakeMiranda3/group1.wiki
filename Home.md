@@ -16,3 +16,6 @@ Colby Daniel : cdanie23@my.westga.edu
 
 William Sitt : wsitt1@my.westga.edu
 
+## Relational Schema Diagram
+<img width="1298" height="1565" alt="print1DB-group1" src="https://github.com/user-attachments/assets/9b993968-dc2e-4dda-a780-dd6b51bcd6af" />
+
