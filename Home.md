@@ -17,5 +17,5 @@ Colby Daniel : cdanie23@my.westga.edu
 William Sitt : wsitt1@my.westga.edu
 
 ## Relational Schema Diagram
-<img width="1298" height="1565" alt="print1DB-group1" src="https://github.com/user-attachments/assets/9b993968-dc2e-4dda-a780-dd6b51bcd6af" />
-
+[text](url)
+<img width="2000" height="2000" alt="sprint1_info_final_schema" src="https://github.com/user-attachments/assets/a0ff8863-66f8-4853-90c5-c35d0206e749" />
