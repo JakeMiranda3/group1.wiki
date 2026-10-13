@@ -18,3 +18,6 @@ William Sitt : wsitt1@my.westga.edu
 
 ## Relational Schema Diagram
 [[Relational Schema Diagram]]
+
+## Sprint 2 Backlog
+[Backlog](https://westga365-my.sharepoint.com/:x:/g/personal/cdanie23_my_westga_edu/IQBlz5ybNf0ESa-Up8xVXjafAZMBfjbHCdUBuwlxvqqPQR0?e=ufaaHh)
